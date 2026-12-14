@@ -226,7 +226,7 @@ endif
 plan-changed: $(CHANGED_STACKS:%=plan-%)
 apply-changed: $(CHANGED_STACKS:%=apply-%)
 changed:
-	@echo '$(if $(CHANGED_STACKS),$(CHANGED_STACKS),(no changed stacks detected))'
+	@echo '$(CHANGED_STACKS)'
 
 # Disable legacy builtin suffix rules (https://www.gnu.org/software/make/manual/html_node/Suffix-Rules.html)
 .SUFFIXES:
